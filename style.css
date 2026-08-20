@@ -453,10 +453,6 @@ nav a:hover {
     text-align: center;
   }
 
-  /* .about-content {
-    flex-direction: column; 
-  } */
-
 }  
 
 
@@ -544,9 +540,9 @@ nav a:hover {
     text-align: center;
   }
 
-  /* .about-content {
-    flex-direction: column; 
-  } */
+  .about-content {
+    width: 100%;
+  } 
 
   .product-grid {
     width: 100%;
