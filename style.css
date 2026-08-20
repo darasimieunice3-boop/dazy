@@ -132,6 +132,8 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  object-fit: cover;
+  object-position: center top;
   align-items: center;
   display: flex;
   justify-content: center;
@@ -436,7 +438,7 @@ nav a:hover {
 
 
 @media(max-width: 768px){
-  .nav-bar, .hero{
+  .nav-bar{
     width: 90%;
     align-items: center;
     gap: 12px;
@@ -462,12 +464,11 @@ nav a:hover {
     max-width: 300px;
     gap: 150px;
     height: 100vh;
-    background: rgb(240, 139, 139);
+    background: rgb(241, 160, 160);
     padding: 100px 30px 30px;
     transition: left 0.4s ease-in-out;
     z-index: 999;
-    border-style: dashed;
-    border-radius: 60px;
+    /* border-style: dashed; */
     box-shadow: 2px 0 10px rgba(13, 14, 13, 0.4);
   }
 
