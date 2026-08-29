@@ -807,15 +807,10 @@
   margin-top: 30px;
 }
 
-.about-content img {
-  padding: 40px 80px;
-  width: 100%;
-  border-radius: 30px;
-}
-
 .about-content h1 {
   text-align: center;
   font-size: 40px;
+  columns: rgb(56, 165, 42);
 }
 
 .about-content p{
@@ -823,16 +818,131 @@
   margin-top: 20px;
 }
 
-.stories {
+.stories-image {
+  flex: 1.2;
+}
+
+.stories-image img {
+  padding: 50px 80px;
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+  object-fit: cover;
+}
+
+
+.craftsmanship-section {
+  padding: 80px 40px;
+  background: #fff;
+  color: #444;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Top Row */
+.craft-row {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-bottom: 80px;
+}
+
+.craft-text {
+  flex: 1;
+}
+
+.craft-text .dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #d4b8a6; /* nude/beige dot */
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.craft-text h2 {
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #ff8888;
+}
+
+.craft-text h4 {
+  line-height: 1.8;
+  color: #050505;
+}
+.craft-text p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #161616;
+  margin-bottom: 15px;
+}
+
+.craft-image {
+  flex: 1;
+}
+
+.craft-image img {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* Core Values */
+.core-values {
+  text-align: center;
+}
+
+.core-values h3 {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 50px;
+  color: #222;
+}
+
+.values-grid {
   display: grid;
-  grid-template-columns: repeat(1, 1fr); /* 2 columns like your screenshot */
-  gap: 30px;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns */
+  gap: 40px;
 }
 
-.stories-text {
-  padding: 40px 80px;
+.value-card .icon {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 15px;
+  background: #faf5f2; /* light nude circle */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
 }
 
+.value-card h4 {
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.value-card p {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.6;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .craft-row {
+    flex-direction: column;
+  }
+  .values-grid {
+    grid-template-columns: 1fr; /* stack to 1 column */
+  }
+}
 
 @media(max-width: 1024px) {
 
@@ -943,6 +1053,9 @@
     left: 0;
   }
 
+  .navigate {
+    display: none;
+  }
   .nav-links li a{
     text-decoration:none;
     color: brown;
@@ -996,6 +1109,10 @@
   }
   .product-grid {
     width: 100%;
+  }
+
+  .navigate{
+    display: none;
   }
 
   .product img {
